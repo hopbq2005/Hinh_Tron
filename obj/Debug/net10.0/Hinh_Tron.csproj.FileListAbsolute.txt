@@ -1,0 +1,14 @@
+C:\Users\hopbq\Documents\Hinh_Tron\obj\Debug\net10.0\Hinh_Tron.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hopbq\Documents\Hinh_Tron\obj\Debug\net10.0\Hinh_Tron.AssemblyInfoInputs.cache
+C:\Users\hopbq\Documents\Hinh_Tron\obj\Debug\net10.0\Hinh_Tron.AssemblyInfo.cs
+C:\Users\hopbq\Documents\Hinh_Tron\obj\Debug\net10.0\Hinh_Tron.csproj.CoreCompileInputs.cache
+C:\Users\hopbq\Documents\Hinh_Tron\bin\Debug\net10.0\Hinh_Tron.exe
+C:\Users\hopbq\Documents\Hinh_Tron\bin\Debug\net10.0\Hinh_Tron.deps.json
+C:\Users\hopbq\Documents\Hinh_Tron\bin\Debug\net10.0\Hinh_Tron.runtimeconfig.json
+C:\Users\hopbq\Documents\Hinh_Tron\bin\Debug\net10.0\Hinh_Tron.dll
+C:\Users\hopbq\Documents\Hinh_Tron\bin\Debug\net10.0\Hinh_Tron.pdb
+C:\Users\hopbq\Documents\Hinh_Tron\obj\Debug\net10.0\Hinh_Tron.dll
+C:\Users\hopbq\Documents\Hinh_Tron\obj\Debug\net10.0\refint\Hinh_Tron.dll
+C:\Users\hopbq\Documents\Hinh_Tron\obj\Debug\net10.0\Hinh_Tron.pdb
+C:\Users\hopbq\Documents\Hinh_Tron\obj\Debug\net10.0\Hinh_Tron.genruntimeconfig.cache
+C:\Users\hopbq\Documents\Hinh_Tron\obj\Debug\net10.0\ref\Hinh_Tron.dll
